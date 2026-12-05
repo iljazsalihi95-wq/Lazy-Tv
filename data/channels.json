@@ -1,17 +1,17 @@
 {
   "version": 5,
-  "updated": "2026-12-04T12:43:14Z",
-  "total": 697,
+  "updated": "2026-12-05T00:34:09Z",
+  "total": 702,
   "checked": 1024,
   "countries": {
     "AL": 14,
     "DE": 224,
-    "IT": 261,
+    "IT": 262,
     "ME": 3,
     "MK": 14,
     "RS": 32,
     "SHQIP": 4,
-    "TR": 139,
+    "TR": 143,
     "XK": 6
   },
   "channels": [
@@ -5836,21 +5836,6 @@
       "type": "hls"
     },
     {
-      "name": "Telegela 647 (720p)",
-      "tvg_id": "Telegela647.it@SD",
-      "logo": "https://i.imgur.com/ppkX45f.png",
-      "group": "News",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "TGCom24 (720p)",
       "tvg_id": "TGCom24.it@SD",
       "logo": "https://i.imgur.com/fPmvbGH.png",
@@ -6554,6 +6539,21 @@
       "referer": "",
       "status": "online",
       "type": "hls"
+    },
+    {
+      "name": "Sky Sport F1 (Italy)",
+      "tvg_id": "SkySportF1.it@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png",
+      "group": "Sports",
+      "language": "ita",
+      "country": "IT",
+      "source": "Italy Backup",
+      "source_id": "it-country",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "stream"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -7441,6 +7441,21 @@
       "type": "hls"
     },
     {
+      "name": "TV7 Benevento (288p) [Not 24/7]",
+      "tvg_id": "TV7Benevento.it@SD",
+      "logo": "https://i.imgur.com/VBhVaKB.png",
+      "group": "Undefined",
+      "language": "ita",
+      "country": "IT",
+      "source": "Italy Backup",
+      "source_id": "it-country",
+      "url": "http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "TV8 (Italy) (720p)",
       "tvg_id": "TV8.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png",
@@ -8146,21 +8161,6 @@
       "type": "hls"
     },
     {
-      "name": "ZICO TV (720p)",
-      "tvg_id": "ZICOTV.rs@SD",
-      "logo": "https://i.imgur.com/8wbTnNW.png",
-      "group": "Music",
-      "language": "",
-      "country": "RS",
-      "source": "Serbia",
-      "source_id": "rs-country",
-      "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Informer TV (720p)",
       "tvg_id": "InformerTV.rs@SD",
       "logo": "https://i.imgur.com/9wdEHRf.png",
@@ -8216,6 +8216,21 @@
       "source_id": "rs-country",
       "url": "https://webtvstream.bhtelecom.ba/sci-fi.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "SOS Kanal Plus (1080p)",
+      "tvg_id": "SOSKanalPlus.rs@SD",
+      "logo": "https://i.imgur.com/9SD40uH.png",
+      "group": "Sports",
+      "language": "",
+      "country": "RS",
+      "source": "Serbia",
+      "source_id": "rs-country",
+      "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
       "type": "hls"
@@ -8566,6 +8581,21 @@
       "type": "hls"
     },
     {
+      "name": "NOW (720p)",
+      "tvg_id": "NOW.tr",
+      "logo": "https://i.imgur.com/5EYjWK7.png",
+      "group": "Entertainment",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Persiana Turkiye",
       "tvg_id": "PersianaTurkiye.fr@SD",
       "logo": "",
@@ -8611,7 +8641,7 @@
       "type": "hls"
     },
     {
-      "name": "Anadolu Net TV (1080p)",
+      "name": "Anadolu Net TV (720p)",
       "tvg_id": "AnadoluNetTV.tr",
       "logo": "https://www.anadolunettv.com/d/r/logo.png",
       "group": "General",
@@ -8641,15 +8671,15 @@
       "type": "hls"
     },
     {
-      "name": "ATV (360p)",
-      "tvg_id": "ATV.tr",
-      "logo": "https://i.imgur.com/HyVUwFC.png",
+      "name": "ATV Alanya (720p)",
+      "tvg_id": "ATVAlanya.tr",
+      "logo": "https://i.imgur.com/bUwarR0.png",
       "group": "General",
       "language": "tur",
       "country": "TR",
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
-      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+      "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -9001,7 +9031,7 @@
       "type": "hls"
     },
     {
-      "name": "Meltem TV (720p)",
+      "name": "Meltem TV (1080p)",
       "tvg_id": "MeltemTV.tr",
       "logo": "https://i.imgur.com/C3m6w5S.png",
       "group": "General",
@@ -9271,21 +9301,6 @@
       "type": "hls"
     },
     {
-      "name": "KN Music TV (1080p)",
-      "tvg_id": "KNMusicTV.az@SD",
-      "logo": "https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png",
-      "group": "Music",
-      "language": "tur",
-      "country": "TR",
-      "source": "Turkey Backup",
-      "source_id": "tr-country",
-      "url": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Kral Pop TV (720p)",
       "tvg_id": "KralPopTV.tr",
       "logo": "https://i.imgur.com/ch365lh.png",
@@ -9490,6 +9505,21 @@
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "A Para (1080p)",
+      "tvg_id": "APara.tr@SD",
+      "logo": "https://i.imgur.com/GjHnq0c.png",
+      "group": "News",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Backup",
+      "source_id": "tr-country",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -9871,6 +9901,21 @@
       "type": "hls"
     },
     {
+      "name": "beIN Sports 1 Turk (1080p)",
+      "tvg_id": "beINSports1Turk.tr",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+      "group": "Sports",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "stream"
+    },
+    {
       "name": "Eurosport 1 Turkiye (1080p)",
       "tvg_id": "Eurosport1.fr@Turkiye",
       "logo": "https://i.imgur.com/olQJgm7.png",
@@ -10244,6 +10289,36 @@
       "referer": "",
       "status": "online",
       "type": "hls"
+    },
+    {
+      "name": "TRT 2 (1440p)",
+      "tvg_id": "TRT2.tr",
+      "logo": "https://i.imgur.com/iOCQdyD.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "TRT 3 (1080p)",
+      "tvg_id": "TRT3.tr",
+      "logo": "https://i.imgur.com/JrWFwBd.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "stream"
     },
     {
       "name": "TRT Avaz (1440p)",
