@@ -1,17 +1,17 @@
 {
   "version": 5,
-  "updated": "2026-12-11T13:25:33Z",
-  "total": 690,
+  "updated": "2026-12-12T09:07:14Z",
+  "total": 689,
   "checked": 1031,
   "countries": {
     "AL": 13,
-    "DE": 211,
-    "IT": 261,
+    "DE": 206,
+    "IT": 262,
     "ME": 3,
     "MK": 15,
-    "RS": 30,
+    "RS": 32,
     "SHQIP": 4,
-    "TR": 147,
+    "TR": 148,
     "XK": 6
   },
   "channels": [
@@ -1636,21 +1636,6 @@
       "type": "hls"
     },
     {
-      "name": "Parlamentsfernsehen 1 (1080p) [Not 24/7]",
-      "tvg_id": "Parlamentsfernsehen1.de@SD",
-      "logo": "https://i.imgur.com/mksEgwx.png",
-      "group": "Legislative",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Autentic Travel (1080p)",
       "tvg_id": "AutenticTravel.de@SD",
       "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png",
@@ -1681,21 +1666,6 @@
       "type": "hls"
     },
     {
-      "name": "HGTV (Germany)",
-      "tvg_id": "HGTV.de@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png",
-      "group": "Lifestyle",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "http://46.244.99.71:8181/stream/18/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Grjngo Western Movies (720p)",
       "tvg_id": "GrjngoWesternMovies.de@SD",
       "logo": "https://i.imgur.com/wFqhK3p.png",
@@ -1706,21 +1676,6 @@
       "source_id": "de-country",
       "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",AXN Black (Germany)",
-      "tvg_id": "AXNBlack.de@SD",
-      "logo": "https://i.imgur.com/Peo1QiZ.png",
-      "group": "Movies",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "http://46.244.99.71:8181/stream/35/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
       "referer": "",
       "status": "online",
       "type": "hls"
@@ -2266,21 +2221,6 @@
       "type": "hls"
     },
     {
-      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Series\",AXN White (Germany)",
-      "tvg_id": "AXNWhite.de@HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg",
-      "group": "Series",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "http://46.244.99.71:8181/stream/50/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "McLeods Tochter",
       "tvg_id": "McLeodsTochter.de@DACH",
       "logo": "https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png",
@@ -2596,21 +2536,6 @@
       "type": "hls"
     },
     {
-      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport 2 Germany",
-      "tvg_id": "Eurosport2.fr@Germany",
-      "logo": "https://i.imgur.com/f56dHgR.png",
-      "group": "Sports",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "http://46.244.99.71:8181/stream/74/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "More Than Sports TV (1080p)",
       "tvg_id": "MoreThanSportsTV.de@SD",
       "logo": "https://i.imgur.com/SLrjImc.png",
@@ -2913,7 +2838,7 @@
     {
       "name": "RiC.today",
       "tvg_id": "RiCtoday.de@HD",
-      "logo": "",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046",
       "group": "Undefined",
       "language": "deu",
       "country": "DE",
@@ -4351,21 +4276,6 @@
       "type": "hls"
     },
     {
-      "name": "La Nuova TV (1080p)",
-      "tvg_id": "LaNuovaTV.it@SD",
-      "logo": "https://i.imgur.com/OHMv86A.png",
-      "group": "General",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "La TR3 Marsala (720p)",
       "tvg_id": "LaTR3Marsala.it@SD",
       "logo": "https://i.imgur.com/R4sqZQu.png",
@@ -4467,6 +4377,21 @@
       "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Odeon 24 (576p)",
+      "tvg_id": "Odeon24.it@SD",
+      "logo": "https://i.imgur.com/Ho7SdXY.png",
+      "group": "General",
+      "language": "ita",
+      "country": "IT",
+      "source": "Italy Backup",
+      "source_id": "it-country",
+      "url": "https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0",
       "status": "online",
       "type": "hls"
     },
@@ -7126,6 +7051,21 @@
       "type": "hls"
     },
     {
+      "name": "TeleMistretta (1080p)",
+      "tvg_id": "TeleMistretta.it@SD",
+      "logo": "https://i.imgur.com/BLhvyEi.png",
+      "group": "Undefined",
+      "language": "ita",
+      "country": "IT",
+      "source": "Italy Backup",
+      "source_id": "it-country",
+      "url": "https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Telemontecarlo (720p)",
       "tvg_id": "Telemontecarlo.it@SD",
       "logo": "https://i.imgur.com/B0NbjcT.png",
@@ -7606,6 +7546,21 @@
       "type": "hls"
     },
     {
+      "name": "KTV (Serbia) (1080p)",
+      "tvg_id": "KTV.rs@SD",
+      "logo": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
+      "group": "General",
+      "language": "",
+      "country": "RS",
+      "source": "Serbia",
+      "source_id": "rs-country",
+      "url": "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Nova (Serbia) (1080p)",
       "tvg_id": "Nova.rs@SD",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest",
@@ -7630,6 +7585,21 @@
       "source": "Serbia",
       "source_id": "rs-country",
       "url": "https://live.novosadska.tv/hls/mystream.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Pannon TV (648p)",
+      "tvg_id": "PannonTV.rs@SD",
+      "logo": "https://i.imgur.com/xQa2idL.png",
+      "group": "General",
+      "language": "",
+      "country": "RS",
+      "source": "Serbia",
+      "source_id": "rs-country",
+      "url": "https://stream.nmih.hu:4102/live.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -7786,6 +7756,21 @@
       "type": "hls"
     },
     {
+      "name": "TV Panon (648p)",
+      "tvg_id": "TVPanon.rs@SD",
+      "logo": "https://i.imgur.com/9ZKA4Gx.png",
+      "group": "General",
+      "language": "",
+      "country": "RS",
+      "source": "Serbia",
+      "source_id": "rs-country",
+      "url": "https://stream2.nmih.hu:4102/live.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "TV Pi Kanal (576p) [Not 24/7]",
       "tvg_id": "TVPiKanal.rs@SD",
       "logo": "https://i.imgur.com/8ugnFa3.png",
@@ -7900,21 +7885,6 @@
       "source": "Serbia",
       "source_id": "rs-country",
       "url": "http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "ZICO TV (720p)",
-      "tvg_id": "ZICOTV.rs@SD",
-      "logo": "https://i.imgur.com/8wbTnNW.png",
-      "group": "Music",
-      "language": "",
-      "country": "RS",
-      "source": "Serbia",
-      "source_id": "rs-country",
-      "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -9106,21 +9076,6 @@
       "type": "hls"
     },
     {
-      "name": "Med Muzik (1080p)",
-      "tvg_id": "MedMuzik.tr",
-      "logo": "https://i.imgur.com/gtUFmCD.png",
-      "group": "Music",
-      "language": "kur",
-      "country": "TR",
-      "source": "Turkey Working",
-      "source_id": "tr-dearbulut",
-      "url": "http://54.36.110.140/live3/live3.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Number 1 Ask (720p)",
       "tvg_id": "Number1Ask.tr",
       "logo": "https://i.imgur.com/slwbux7.png",
@@ -10006,6 +9961,21 @@
       "type": "hls"
     },
     {
+      "name": "Show TV (1080p)",
+      "tvg_id": "ShowTV.tr",
+      "logo": "https://i.imgur.com/1l7SCCu.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Star TV (720p)",
       "tvg_id": "StarTV.tr",
       "logo": "https://i.imgur.com/9O3DHRB.png",
@@ -10105,6 +10075,21 @@
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
       "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "TRT 2 (1440p)",
+      "tvg_id": "TRT2.tr",
+      "logo": "https://i.imgur.com/iOCQdyD.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
