@@ -1,17 +1,17 @@
 {
   "version": 5,
-  "updated": "2026-12-22T06:18:29Z",
-  "total": 704,
-  "checked": 1014,
+  "updated": "2026-12-22T18:41:48Z",
+  "total": 700,
+  "checked": 1015,
   "countries": {
-    "AL": 15,
+    "AL": 16,
     "DE": 207,
-    "IT": 265,
+    "IT": 261,
     "ME": 3,
     "MK": 10,
     "RS": 31,
     "SHQIP": 4,
-    "TR": 161,
+    "TR": 160,
     "XK": 8
   },
   "channels": [
@@ -70,6 +70,21 @@
       "source": "Albania",
       "source_id": "al-country",
       "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Zjarr TV (360p)",
+      "tvg_id": "ZjarrTV.al@SD",
+      "logo": "https://i.imgur.com/hNuWZWe.png",
+      "group": "General",
+      "language": "sqi",
+      "country": "AL",
+      "source": "Albania",
+      "source_id": "al-country",
+      "url": "https://zjarr.future.al/hls/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -166,7 +181,7 @@
       "type": "hls"
     },
     {
-      "name": "CNA (Albania) (1080p)",
+      "name": "CNA (1080p)",
       "tvg_id": "CNA.al@SD",
       "logo": "https://codeit.al/wp-content/uploads/2020/08/cna.png",
       "group": "News",
@@ -181,7 +196,7 @@
       "type": "hls"
     },
     {
-      "name": "News 24 (Albania) (392p)",
+      "name": "News 24 (392p)",
       "tvg_id": "News24.al@SD",
       "logo": "https://i.imgur.com/eG33jue.png",
       "group": "News",
@@ -286,7 +301,7 @@
       "type": "hls"
     },
     {
-      "name": "South Park: Butters Collection (Germany)",
+      "name": "South Park: Butters Collection",
       "tvg_id": "SouthParkButtersCollection.de@DACH",
       "logo": "https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png",
       "group": "Animation;Comedy",
@@ -346,7 +361,7 @@
       "type": "hls"
     },
     {
-      "name": "Becker (Germany)",
+      "name": "Becker",
       "tvg_id": "Becker.de@DACH",
       "logo": "https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png",
       "group": "Comedy",
@@ -376,7 +391,7 @@
       "type": "hls"
     },
     {
-      "name": "Comedy Central (Germany)",
+      "name": "Comedy Central",
       "tvg_id": "ComedyCentral.de@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "group": "Comedy",
@@ -631,7 +646,7 @@
       "type": "hls"
     },
     {
-      "name": "Pluto TV Space (Germany)",
+      "name": "Pluto TV Space",
       "tvg_id": "PlutoTVSpace.de@DACH",
       "logo": "https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png",
       "group": "Documentary",
@@ -706,7 +721,7 @@
       "type": "hls"
     },
     {
-      "name": "arte (Germany) HD",
+      "name": "arte HD",
       "tvg_id": "arte.de@HD",
       "logo": "https://i.imgur.com/ecXMjNl.png",
       "group": "Entertainment",
@@ -721,7 +736,7 @@
       "type": "hls"
     },
     {
-      "name": "Auction Hunters (Germany)",
+      "name": "Auction Hunters",
       "tvg_id": "AuctionHunters.de@DACH",
       "logo": "https://i.imgur.com/4SPOVN7.png",
       "group": "Entertainment",
@@ -796,7 +811,7 @@
       "type": "hls"
     },
     {
-      "name": "MTV (Germany)",
+      "name": "MTV",
       "tvg_id": "MTV.de@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "group": "Entertainment",
@@ -1471,21 +1486,6 @@
       "type": "hls"
     },
     {
-      "name": "WDR Fernsehen Dortmund (720p) [Geo-blocked]",
-      "tvg_id": "WDRFernsehen.de@Dortmund",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
-      "group": "General",
-      "language": "deu",
-      "country": "DE",
-      "source": "Germany",
-      "source_id": "de-country",
-      "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "WDR Fernsehen Duisburg (720p) [Geo-blocked]",
       "tvg_id": "WDRFernsehen.de@Duisburg",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
@@ -1621,7 +1621,7 @@
       "type": "hls"
     },
     {
-      "name": "Nick Jr. Club (Germany) (720p)",
+      "name": "Nick Jr. Club (720p)",
       "tvg_id": "NickJrClub.de@DACH",
       "logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png",
       "group": "Kids",
@@ -1636,7 +1636,7 @@
       "type": "hls"
     },
     {
-      "name": "Nickelodeon (Germany)",
+      "name": "Nickelodeon",
       "tvg_id": "Nickelodeon.de@SD",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "group": "Kids",
@@ -1756,7 +1756,7 @@
       "type": "hls"
     },
     {
-      "name": "Pluto TV Bud & Terence (Germany)",
+      "name": "Pluto TV Bud & Terence",
       "tvg_id": "PlutoTVBudTerence.de@DACH",
       "logo": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png",
       "group": "Movies",
@@ -1831,7 +1831,7 @@
       "type": "hls"
     },
     {
-      "name": "Pluto TV Star Trek (Germany)",
+      "name": "Pluto TV Star Trek",
       "tvg_id": "PlutoTVStarTrek.de@DACH",
       "logo": "https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png",
       "group": "Movies;Series",
@@ -2146,7 +2146,7 @@
       "type": "hls"
     },
     {
-      "name": "EWTN (Germany) (720p)",
+      "name": "EWTN (720p)",
       "tvg_id": "EWTN.de@SD",
       "logo": "https://i.imgur.com/NXeygNk.png",
       "group": "Religious",
@@ -2176,7 +2176,7 @@
       "type": "hls"
     },
     {
-      "name": "Light Channel (Germany) (576p) [Not 24/7]",
+      "name": "Light Channel (576p) [Not 24/7]",
       "tvg_id": "LightChannel.de@SD",
       "logo": "https://i.imgur.com/0OmBlfE.png",
       "group": "Religious",
@@ -2191,7 +2191,7 @@
       "type": "hls"
     },
     {
-      "name": "Sophia TV (Germany) (720p)",
+      "name": "Sophia TV (720p)",
       "tvg_id": "SophiaTV.de@SD",
       "logo": "https://i.imgur.com/1hNgHbB.png",
       "group": "Religious",
@@ -2236,7 +2236,7 @@
       "type": "hls"
     },
     {
-      "name": "Awkward (Germany)",
+      "name": "Awkward",
       "tvg_id": "Awkward.de@DACH",
       "logo": "https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png",
       "group": "Series",
@@ -2461,7 +2461,7 @@
       "type": "hls"
     },
     {
-      "name": "Juwelo (Germany) (720p)",
+      "name": "Juwelo (720p)",
       "tvg_id": "Juwelo.de@SD",
       "logo": "https://i.imgur.com/vmX8Qin.png",
       "group": "Shop",
@@ -2491,7 +2491,7 @@
       "type": "hls"
     },
     {
-      "name": "QVC (Germany) (720p)",
+      "name": "QVC (720p)",
       "tvg_id": "QVC.de@SD",
       "logo": "https://i.imgur.com/EybRtsI.png",
       "group": "Shop",
@@ -2506,7 +2506,7 @@
       "type": "hls"
     },
     {
-      "name": "QVC Style (Germany) (540p)",
+      "name": "QVC Style (540p)",
       "tvg_id": "QVCStyle.de@SD",
       "logo": "https://i.imgur.com/DwdkHGj.png",
       "group": "Shop",
@@ -2611,7 +2611,7 @@
       "type": "hls"
     },
     {
-      "name": "Sport1 (Germany) (540p)",
+      "name": "Sport1 (540p)",
       "tvg_id": "Sport1.de@SD",
       "logo": "https://i.imgur.com/Tsjt7v9.png",
       "group": "Sports",
@@ -2680,6 +2680,21 @@
       "source": "Germany",
       "source_id": "de-country",
       "url": "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Bibel TV (720p)",
+      "tvg_id": "BibelTV.de@SD",
+      "logo": "https://i.imgur.com/RLwmrk3.png",
+      "group": "Undefined",
+      "language": "deu",
+      "country": "DE",
+      "source": "Germany",
+      "source_id": "de-country",
+      "url": "https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -2911,7 +2926,7 @@
       "type": "stream"
     },
     {
-      "name": "RTL (Germany)",
+      "name": "RTL",
       "tvg_id": "RTL.de@SD",
       "logo": "https://i.imgur.com/94K94k2.png",
       "group": "Undefined",
@@ -3241,7 +3256,7 @@
       "type": "hls"
     },
     {
-      "name": "TVA (Germany) (1080p) [Not 24/7]",
+      "name": "TVA (1080p) [Not 24/7]",
       "tvg_id": "TVA.de@SD",
       "logo": "https://i.imgur.com/Gg6d4Jb.png",
       "group": "Undefined",
@@ -3406,7 +3421,7 @@
       "type": "hls"
     },
     {
-      "name": "Cartoonito (Italy) HD (720p)",
+      "name": "Cartoonito HD (720p)",
       "tvg_id": "Cartoonito.it@HD",
       "logo": "https://i.imgur.com/6vYWCD0.png",
       "group": "Animation;Kids",
@@ -3451,7 +3466,7 @@
       "type": "hls"
     },
     {
-      "name": "Discovery Turbo (Italy) (1080p)",
+      "name": "Discovery Turbo (1080p)",
       "tvg_id": "DiscoveryTurbo.it@SD",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png",
       "group": "Auto",
@@ -3496,7 +3511,7 @@
       "type": "hls"
     },
     {
-      "name": "Comedy Central (Italy) (720p)",
+      "name": "Comedy Central (720p)",
       "tvg_id": "ComedyCentral.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "group": "Comedy",
@@ -3556,7 +3571,7 @@
       "type": "hls"
     },
     {
-      "name": "Food Network (Italy) (1080p)",
+      "name": "Food Network (1080p)",
       "tvg_id": "FoodNetwork.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
       "group": "Cooking",
@@ -3826,7 +3841,7 @@
       "type": "hls"
     },
     {
-      "name": "Discovery Channel (Italy) (1080p)",
+      "name": "Discovery Channel (1080p)",
       "tvg_id": "DiscoveryChannel.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "group": "Entertainment",
@@ -3841,7 +3856,7 @@
       "type": "hls"
     },
     {
-      "name": "Discovery Channel (Italy) HD (720p)",
+      "name": "Discovery Channel HD (720p)",
       "tvg_id": "DiscoveryChannel.it@HD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "group": "Entertainment",
@@ -3856,7 +3871,7 @@
       "type": "hls"
     },
     {
-      "name": "Geordie Shore (Germany)",
+      "name": "Geordie Shore",
       "tvg_id": "GeordieShore.de@IT",
       "logo": "https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png",
       "group": "Entertainment",
@@ -4411,21 +4426,6 @@
       "type": "hls"
     },
     {
-      "name": "Odeon 24 (576p)",
-      "tvg_id": "Odeon24.it@SD",
-      "logo": "https://i.imgur.com/Ho7SdXY.png",
-      "group": "General",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Onda Novara TV (720p) [Not 24/7]",
       "tvg_id": "OndaNovaraTV.it@SD",
       "logo": "https://i.imgur.com/DTxhOhT.png",
@@ -4441,7 +4441,7 @@
       "type": "hls"
     },
     {
-      "name": "Onda TV (Italy) (568p)",
+      "name": "Onda TV (568p)",
       "tvg_id": "OndaTV.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg",
       "group": "General",
@@ -4786,7 +4786,7 @@
       "type": "hls"
     },
     {
-      "name": "Super TV (Italy) (720p)",
+      "name": "Super TV (720p)",
       "tvg_id": "SuperTV.it@SD",
       "logo": "https://i.imgur.com/hxF3yhw.png",
       "group": "General;Series",
@@ -4816,7 +4816,7 @@
       "type": "hls"
     },
     {
-      "name": "Boing (Italy) HD (1080p)",
+      "name": "Boing HD (1080p)",
       "tvg_id": "Boing.it@HD",
       "logo": "https://i.imgur.com/rabKj9i.png",
       "group": "Kids",
@@ -4846,7 +4846,7 @@
       "type": "hls"
     },
     {
-      "name": "Nick Jr. (Italy) (720p)",
+      "name": "Nick Jr. (720p)",
       "tvg_id": "NickJr.it@SD",
       "logo": "https://i.imgur.com/6p3eFgf.png",
       "group": "Kids",
@@ -4981,7 +4981,7 @@
       "type": "hls"
     },
     {
-      "name": "DMAX (Italy) (1080p)",
+      "name": "DMAX (1080p)",
       "tvg_id": "DMAX.it@SD",
       "logo": "https://i.imgur.com/uGd9fnn.png",
       "group": "Lifestyle",
@@ -4996,7 +4996,7 @@
       "type": "hls"
     },
     {
-      "name": "DMAX (Italy) HD (720p)",
+      "name": "DMAX HD (720p)",
       "tvg_id": "DMAX.it@HD",
       "logo": "https://i.imgur.com/uGd9fnn.png",
       "group": "Lifestyle",
@@ -5011,7 +5011,7 @@
       "type": "hls"
     },
     {
-      "name": "HGTV (Italy) (1080p)",
+      "name": "HGTV (1080p)",
       "tvg_id": "HGTV.it@SD",
       "logo": "https://i.imgur.com/ejPii8T.png",
       "group": "Lifestyle",
@@ -5116,7 +5116,7 @@
       "type": "hls"
     },
     {
-      "name": "Pluto TV Film (Germany)",
+      "name": "Pluto TV Film",
       "tvg_id": "PlutoTVFilm.de@IT",
       "logo": "https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png",
       "group": "Movies",
@@ -5530,6 +5530,21 @@
       "source": "Italy Backup",
       "source_id": "it-country",
       "url": "https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Giornale Radio TV (720p)",
+      "tvg_id": "GiornaleRadioTV.it@SD",
+      "logo": "https://i.imgur.com/2Y5qiao.png",
+      "group": "News",
+      "language": "ita",
+      "country": "IT",
+      "source": "Italy Backup",
+      "source_id": "it-country",
+      "url": "https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -6121,7 +6136,7 @@
       "type": "hls"
     },
     {
-      "name": "Juwelo (Italy) (480p)",
+      "name": "Juwelo (480p)",
       "tvg_id": "Juwelo.it@SD",
       "logo": "https://i.imgur.com/T3r1khc.png",
       "group": "Shop",
@@ -6211,7 +6226,7 @@
       "type": "hls"
     },
     {
-      "name": "Inter TV (Italy) (1080p)",
+      "name": "Inter TV (1080p)",
       "tvg_id": "InterTV.it@SD",
       "logo": "https://i.imgur.com/FUTqh2L.png",
       "group": "Sports",
@@ -6220,21 +6235,6 @@
       "source": "Italy Backup",
       "source_id": "it-country",
       "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "Lazio Style Channel HD (720p)",
-      "tvg_id": "LazioStyleChannel.it@HD",
-      "logo": "https://i.imgur.com/vDB8HFq.png",
-      "group": "Sports",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -6301,7 +6301,7 @@
       "type": "hls"
     },
     {
-      "name": "Pluto TV Sport (Germany)",
+      "name": "Pluto TV Sport",
       "tvg_id": "PlutoTVSport.de@IT",
       "logo": "https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png",
       "group": "Sports",
@@ -6340,21 +6340,6 @@
       "source": "Italy Backup",
       "source_id": "it-country",
       "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "Sportitalia Solocalcio (1080p)",
-      "tvg_id": "SportitaliaSolocalcio.it@SD",
-      "logo": "https://i.imgur.com/hu56Ya5.png",
-      "group": "Sports",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -6451,7 +6436,7 @@
       "type": "hls"
     },
     {
-      "name": "Euro TV (Italy) (720p) [Not 24/7]",
+      "name": "Euro TV (720p) [Not 24/7]",
       "tvg_id": "EuroTV.it@SD",
       "logo": "https://i.imgur.com/HFWWzKT.png",
       "group": "Undefined",
@@ -6931,7 +6916,7 @@
       "type": "hls"
     },
     {
-      "name": "RTP (Italy) (720p)",
+      "name": "RTP (720p)",
       "tvg_id": "RTP.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png",
       "group": "Undefined",
@@ -6976,7 +6961,7 @@
       "type": "hls"
     },
     {
-      "name": "Sophia TV (Italy) (720p)",
+      "name": "Sophia TV (720p)",
       "tvg_id": "SophiaTV.it@SD",
       "logo": "https://i.imgur.com/RPXusvS.png",
       "group": "Undefined",
@@ -7111,21 +7096,6 @@
       "type": "hls"
     },
     {
-      "name": "TeleMia Extra (576p)",
-      "tvg_id": "TeleMiaExtra.it@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png",
-      "group": "Undefined",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "TeleMistretta (1080p)",
       "tvg_id": "TeleMistretta.it@SD",
       "logo": "https://i.imgur.com/BLhvyEi.png",
@@ -7231,21 +7201,6 @@
       "type": "hls"
     },
     {
-      "name": "TV Yes Italia (720p)",
-      "tvg_id": "TVYesItalia.it@SD",
-      "logo": "https://i.imgur.com/3CDxatu.png",
-      "group": "Undefined",
-      "language": "ita",
-      "country": "IT",
-      "source": "Italy Backup",
-      "source_id": "it-country",
-      "url": "https://stream1.aswifi.it/radioyes/live/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "TV7 Benevento (288p) [Not 24/7]",
       "tvg_id": "TV7Benevento.it@SD",
       "logo": "https://i.imgur.com/VBhVaKB.png",
@@ -7261,7 +7216,7 @@
       "type": "hls"
     },
     {
-      "name": "TV8 (Italy) (720p)",
+      "name": "TV8 (720p)",
       "tvg_id": "TV8.it@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png",
       "group": "Undefined",
@@ -7561,7 +7516,7 @@
       "type": "hls"
     },
     {
-      "name": "KTV (Serbia) (1080p)",
+      "name": "KTV (1080p)",
       "tvg_id": "KTV.rs@SD",
       "logo": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
       "group": "General",
@@ -7576,7 +7531,7 @@
       "type": "hls"
     },
     {
-      "name": "Nova (Serbia) (1080p)",
+      "name": "Nova (1080p)",
       "tvg_id": "Nova.rs@SD",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest",
       "group": "General",
@@ -7621,7 +7576,7 @@
       "type": "hls"
     },
     {
-      "name": "RTS 1 (Serbia) (720p) [Not 24/7]",
+      "name": "RTS 1 (720p) [Not 24/7]",
       "tvg_id": "RTS1.rs@SD",
       "logo": "https://i.imgur.com/S1pKHSR.png",
       "group": "General",
@@ -7651,7 +7606,7 @@
       "type": "hls"
     },
     {
-      "name": "RTV 1 (Serbia) (1080p)",
+      "name": "RTV 1 (1080p)",
       "tvg_id": "RTV1.rs@SD",
       "logo": "https://i.imgur.com/CG44YT3.png",
       "group": "General",
@@ -7696,6 +7651,21 @@
       "type": "hls"
     },
     {
+      "name": "RTV Novi Pazar (1080p)",
+      "tvg_id": "RTVNoviPazar.rs@SD",
+      "logo": "https://i.imgur.com/NpyRVyC.png",
+      "group": "General",
+      "language": "",
+      "country": "RS",
+      "source": "Serbia",
+      "source_id": "rs-country",
+      "url": "https://tv.rtvnp.rs/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Sandzak TV (576p)",
       "tvg_id": "SandzakTV.rs@SD",
       "logo": "https://i.imgur.com/lm9Fgsp.png",
@@ -7711,7 +7681,7 @@
       "type": "hls"
     },
     {
-      "name": "TV AS (Serbia) (576p)",
+      "name": "TV AS (576p)",
       "tvg_id": "TVAS.rs@SD",
       "logo": "https://i.imgur.com/LIUtEgD.png",
       "group": "General",
@@ -7750,21 +7720,6 @@
       "source": "Serbia",
       "source_id": "rs-country",
       "url": "https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "TV Panon (648p)",
-      "tvg_id": "TVPanon.rs@SD",
-      "logo": "https://i.imgur.com/9ZKA4Gx.png",
-      "group": "General",
-      "language": "",
-      "country": "RS",
-      "source": "Serbia",
-      "source_id": "rs-country",
-      "url": "https://stream2.nmih.hu:4102/live.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -8289,7 +8244,22 @@
       "country": "TR",
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
-      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+      "url": "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "NOW (720p)",
+      "tvg_id": "NOW.tr@SD",
+      "logo": "https://i.imgur.com/5EYjWK7.png",
+      "group": "Entertainment",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Backup",
+      "source_id": "tr-country",
+      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -8386,7 +8356,7 @@
       "type": "hls"
     },
     {
-      "name": "Aras TV (576p)",
+      "name": "Aras TV (720p)",
       "tvg_id": "ArasTV.tr",
       "logo": "https://i.imgur.com/JsDCyWG.png",
       "group": "General",
@@ -8401,7 +8371,7 @@
       "type": "hls"
     },
     {
-      "name": "ATV (1080p)",
+      "name": "ATV (360p)",
       "tvg_id": "ATV.tr",
       "logo": "https://i.imgur.com/HyVUwFC.png",
       "group": "General",
@@ -8409,7 +8379,7 @@
       "country": "TR",
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -9025,21 +8995,6 @@
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "TRT Cocuk (1440p)",
-      "tvg_id": "TRTCocuk.tr",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
-      "group": "Kids",
-      "language": "tur",
-      "country": "TR",
-      "source": "Turkey Working",
-      "source_id": "tr-dearbulut",
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -9916,21 +9871,6 @@
       "type": "hls"
     },
     {
-      "name": "Bir TV (720p)",
-      "tvg_id": "BirTV.tr",
-      "logo": "https://birtv.tv/assets/upload/637f83951df60.png",
-      "group": "Undefined",
-      "language": "tur",
-      "country": "TR",
-      "source": "Turkey Working",
-      "source_id": "tr-dearbulut",
-      "url": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
       "name": "Bric ve Satranc TV (480p)",
       "tvg_id": "BricveSatrancTV.tr",
       "logo": "https://i.imgur.com/TXDV1ty.png",
@@ -10059,6 +9999,21 @@
       "country": "TR",
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
+      "url": "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
+      "name": "Power TV (1080p)",
+      "tvg_id": "PowerTV.tr@SD",
+      "logo": "https://i.imgur.com/XSL1gd7.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Backup",
+      "source_id": "tr-country",
       "url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
@@ -10090,21 +10045,6 @@
       "source": "Turkey Backup",
       "source_id": "tr-country",
       "url": "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "Semerkand TV (1080p)",
-      "tvg_id": "SemerkandTV.tr",
-      "logo": "https://i.imgur.com/UVGGrQd.png",
-      "group": "Undefined",
-      "language": "tur",
-      "country": "TR",
-      "source": "Turkey Working",
-      "source_id": "tr-dearbulut",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
@@ -10186,6 +10126,21 @@
       "type": "hls"
     },
     {
+      "name": "Tele 1 (1080p)",
+      "tvg_id": "Tele1.tr",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png",
+      "group": "Undefined",
+      "language": "tur",
+      "country": "TR",
+      "source": "Turkey Working",
+      "source_id": "tr-dearbulut",
+      "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "referer": "",
+      "status": "online",
+      "type": "hls"
+    },
+    {
       "name": "Tempo TV (720p)",
       "tvg_id": "TempoTV.tr",
       "logo": "https://i.imgur.com/tZpx32y.png",
@@ -10240,21 +10195,6 @@
       "source": "Turkey Working",
       "source_id": "tr-dearbulut",
       "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
-      "referer": "",
-      "status": "online",
-      "type": "hls"
-    },
-    {
-      "name": "TRT 2 (1440p)",
-      "tvg_id": "TRT2.tr",
-      "logo": "https://i.imgur.com/iOCQdyD.png",
-      "group": "Undefined",
-      "language": "tur",
-      "country": "TR",
-      "source": "Turkey Working",
-      "source_id": "tr-dearbulut",
-      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
       "referer": "",
       "status": "online",
